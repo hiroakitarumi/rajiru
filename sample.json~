@@ -1,0 +1,28 @@
+﻿{
+    "text":[
+	{
+	    "source":"らじる★らじる 聴き逃しサービス]クラシックの庭 クラシックの庭",
+	    "replace":"クラシックの庭"
+	},
+	{
+	    "source":"	    ",
+	    "replace":""
+	},
+	{
+	    "source":"	    ",
+	    "replace":"	    "
+	},
+	{
+	    "source":"	    ",
+	    "replace":" "
+	},
+	{
+	    "source":"2",
+	    "replace":"3"
+	}
+    ],
+    "PROP":[
+	{},
+	{}}
+}
+	
